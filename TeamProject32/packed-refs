@@ -1,0 +1,8 @@
+# pack-refs with: peeled fully-peeled sorted 
+fcaa937f5affec0516d5fe066271b130a20379ed refs/remotes/origin/Develop
+9ba997eac58ed02b1b16e6f6d01907e856fc7a36 refs/remotes/origin/Orders
+23b07bedcf94c6deb2e56a149a4aa7d6541d8d91 refs/remotes/origin/OrdersFeature
+d77592fe3838552f3298d1fb4d0dc918d697fafc refs/remotes/origin/UsersFeature
+ed9264e72ffbddd197bf95f743f741a06793a00f refs/remotes/origin/feature-Menu_item_itemtypes
+05f8897f73b230b2c1fc86491bc5c03181e8e135 refs/remotes/origin/javaFx
+7b04e26d3f1e0cd7c1927f8d4aafd256fc39448c refs/remotes/origin/main

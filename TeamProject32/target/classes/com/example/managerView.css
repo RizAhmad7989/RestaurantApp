@@ -1,0 +1,12 @@
+.root{
+}
+.Label{
+    -fx-font-family: "sans-serif";
+}
+.LinkButtons{
+    -fx-font-size: 10pt;
+    -fx-font-weight: bold;
+}
+.LinkButtons:hover{
+    -fx-underline: true;
+}

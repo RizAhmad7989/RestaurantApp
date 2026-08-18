@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fitToHeight="true" fitToWidth="true" styleClass="scroll-bar" stylesheets="@app.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.WaiterView">
+    <content>
+        <VBox alignment="TOP_CENTER" prefWidth="1024.0" styleClass="vBox" stylesheets="@app.css">
+            <children>
+                <Label alignment="TOP_LEFT" maxHeight="-Infinity" minHeight="-Infinity" prefHeight="100.0" styleClass="titleBanner" stylesheets="@app.css" text="OAXACA" textAlignment="CENTER" textFill="WHITE">
+                    <font>
+                        <Font name="Algerian" size="88.0" />
+                    </font>
+                </Label>
+                <StackPane>
+                    <children>
+                        <VBox id="welcomePageVBox" maxHeight="1.7976931348623157E308" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="800.0" stylesheets="@app.css" StackPane.alignment="CENTER">
+                            <StackPane.margin>
+                                <Insets top="50.0" />
+                            </StackPane.margin>
+                            <children>
+                                <Label alignment="TOP_CENTER" contentDisplay="TOP" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="100.0" prefWidth="600.0" styleClass="welcomeLabel" stylesheets="@app.css" text="Front of House" textAlignment="CENTER" textFill="WHITE">
+                                    <font>
+                                        <Font name="Candara Bold" size="84.0" />
+                                    </font>
+                                    <VBox.margin>
+                                        <Insets left="100.0" />
+                                    </VBox.margin>
+                                </Label>
+                                <VBox id="menuOuterVBox" alignment="TOP_CENTER" maxHeight="1.7976931348623157E308" maxWidth="-Infinity" prefHeight="250.0" prefWidth="700.0" stylesheets="@app.css">
+                                    <VBox.margin>
+                                        <Insets bottom="50.0" left="50.0" />
+                                    </VBox.margin>
+                                    <children>
+                              <Label styleClass="mediumHeading" text="Manage Orders" textFill="WHITE">
+                                 <VBox.margin>
+                                    <Insets top="15.0" />
+                                 </VBox.margin>
+                              </Label>
+                                        <VBox fx:id="startersVBox">
+                                            <VBox.margin>
+                                                <Insets left="25.0" top="15.0" />
+                                            </VBox.margin>
+                                            <children>
+                                                <HBox fx:id="placedHBox" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="50.0" prefWidth="650.0" spacing="325.0" styleClass="menuHeader">
+                                                    <children>
+                                                        <Label minWidth="-Infinity" prefWidth="250.0" styleClass="smallHeading" text="Placed">
+                                                            <font>
+                                                                <Font size="30.0" />
+                                                            </font>
+                                                            <HBox.margin>
+                                                                <Insets />
+                                                            </HBox.margin>
+                                                        </Label>
+                                                        <Button fx:id="placedButton" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#addPlaced" prefHeight="40.0" prefWidth="40.0" styleClass="menuHeaderButton" text="+">
+                                                            <HBox.margin>
+                                                                <Insets />
+                                                            </HBox.margin>
+                                                        </Button>
+                                                    </children>
+                                                </HBox>
+                                                <VBox fx:id="placedOrdersVBox" prefHeight="0.0" prefWidth="650.0" styleClass="orderVBox" />
+                                            </children>
+                                        </VBox>
+                                        <VBox fx:id="mainsVBox">
+                                            <children>
+                                                <HBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="50.0" prefWidth="650.0" spacing="325.0" styleClass="menuHeader">
+                                                    <children>
+                                                        <Label minWidth="-Infinity" prefWidth="250.0" styleClass="smallHeading" text="Preparing">
+                                                            <font>
+                                                                <Font size="30.0" />
+                                                            </font>
+                                                            <HBox.margin>
+                                                                <Insets />
+                                                            </HBox.margin>
+                                                        </Label>
+                                                        <Button fx:id="preparingButton" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#addPreparing" prefHeight="40.0" prefWidth="40.0" styleClass="menuHeaderButton" text="+">
+                                                            <HBox.margin>
+                                                                <Insets />
+                                                            </HBox.margin>
+                                                        </Button>
+                                                    </children>
+                                                </HBox>
+                                                <VBox fx:id="preparingOrdersVBox" />
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="25.0" />
+                                            </VBox.margin>
+                                        </VBox>
+                                        <VBox fx:id="dessertsVBox">
+                                            <children>
+                                                <HBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="50.0" prefWidth="650.0" spacing="325.0" styleClass="menuHeader">
+                                                    <children>
+                                                        <Label minWidth="-Infinity" prefWidth="250.0" styleClass="smallHeading" text="Ready">
+                                                            <font>
+                                                                <Font size="30.0" />
+                                                            </font>
+                                                            <HBox.margin>
+                                                                <Insets />
+                                                            </HBox.margin>
+                                                        </Label>
+                                                        <Button fx:id="readyButton" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#addReady" prefHeight="40.0" prefWidth="40.0" styleClass="menuHeaderButton" text="+">
+                                                            <HBox.margin>
+                                                                <Insets />
+                                                            </HBox.margin>
+                                                        </Button>
+                                                    </children>
+                                                </HBox>
+                                                <VBox fx:id="readyOrdersVBox" />
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="25.0" />
+                                            </VBox.margin>
+                                        </VBox>
+                              <VBox fx:id="sidesVBox1">
+                                 <children>
+                                    <HBox fx:id="deliveredOrderVBox" alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="50.0" prefWidth="650.0" spacing="325.0" styleClass="menuHeader">
+                                       <children>
+                                          <Label minWidth="-Infinity" prefWidth="250.0" styleClass="smallHeading" text="Delivered">
+                                             <font>
+                                                <Font size="30.0" />
+                                             </font>
+                                             <HBox.margin>
+                                                <Insets />
+                                             </HBox.margin>
+                                          </Label>
+                                          <Button fx:id="deliveredButton" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#addDelivered" prefHeight="40.0" prefWidth="40.0" styleClass="menuHeaderButton" text="+">
+                                             <HBox.margin>
+                                                <Insets />
+                                             </HBox.margin>
+                                          </Button>
+                                       </children>
+                                    </HBox>
+                                    <VBox fx:id="deliveredOrdersVBox" />
+                                 </children>
+                                 <VBox.margin>
+                                    <Insets left="25.0" />
+                                 </VBox.margin>
+                              </VBox>
+                                        <VBox fx:id="cancelledOrderVBox">
+                                            <children>
+                                                <HBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="50.0" prefWidth="650.0" spacing="325.0" styleClass="menuHeader">
+                                                    <children>
+                                                        <Label minWidth="-Infinity" prefWidth="250.0" styleClass="smallHeading" text="Cancelled">
+                                                            <font>
+                                                                <Font size="30.0" />
+                                                            </font>
+                                                            <HBox.margin>
+                                                                <Insets />
+                                                            </HBox.margin>
+                                                        </Label>
+                                                        <Button fx:id="cancelledButton" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#addCancelled" prefHeight="40.0" prefWidth="40.0" styleClass="menuHeaderButton" text="+">
+                                                            <HBox.margin>
+                                                                <Insets />
+                                                            </HBox.margin>
+                                                        </Button>
+                                                    </children>
+                                                </HBox>
+                                                <VBox fx:id="cancelledOrdersVBox" />
+                                            </children>
+                                            <VBox.margin>
+                                                <Insets left="25.0" />
+                                            </VBox.margin>
+                                        </VBox>
+                                    </children>
+                                    <padding>
+                                        <Insets bottom="25.0" />
+                                    </padding>
+                                </VBox>
+                            </children>
+                        </VBox>
+                    </children>
+                    <VBox.margin>
+                        <Insets />
+                    </VBox.margin>
+                </StackPane>
+            <VBox id="welcomePageVBox" maxHeight="1.7976931348623157E308" maxWidth="-Infinity" minWidth="-Infinity" prefWidth="800.0" stylesheets="@app.css">
+               <children>
+                  <VBox id="menuOuterVBox" alignment="TOP_CENTER" maxHeight="1.7976931348623157E308" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="250.0" prefWidth="700.0" stylesheets="@app.css">
+                     <VBox.margin>
+                        <Insets left="50.0" top="25.0" />
+                     </VBox.margin>
+                     <children>
+                        <Label styleClass="mediumHeading" text="Order Functions" textFill="WHITE">
+                           <VBox.margin>
+                              <Insets top="15.0" />
+                           </VBox.margin>
+                        </Label>
+                        <HBox alignment="CENTER" prefWidth="200.0" spacing="50.0">
+                           <children>
+                              <Button fx:id="editOrderButton" mnemonicParsing="false" prefWidth="250.0" styleClass="addNewUserButton" text="Edit Order">
+                                 <HBox.margin>
+                                    <Insets />
+                                 </HBox.margin>
+                              </Button>
+                              <Button fx:id="cancelledOrderButton" mnemonicParsing="false" onAction="#cancelOrder" prefWidth="250.0" styleClass="addNewUserButton" text="Cancel Order" />
+                           </children>
+                           <VBox.margin>
+                              <Insets bottom="25.0" top="15.0" />
+                           </VBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER" spacing="50.0">
+                           <children>
+                              <Button fx:id="confirmOrderButton" mnemonicParsing="false" onAction="#confirmOrder" prefWidth="250.0" styleClass="addNewUserButton" text="Confirm Order">
+                                 <HBox.margin>
+                                    <Insets />
+                                 </HBox.margin>
+                              </Button>
+                              <Button fx:id="deliveredOrderButton" mnemonicParsing="false" onAction="#deliverOrder" prefWidth="250.0" styleClass="addNewUserButton" text="Delivered Order" />
+                           </children>
+                        </HBox>
+                        <Label fx:id="errorLabel" styleClass="standardText" textFill="#9a2727">
+                           <VBox.margin>
+                              <Insets top="15.0" />
+                           </VBox.margin>
+                        </Label>
+                        <Button fx:id="deleteOrderBtn" mnemonicParsing="false" onAction="#deleteOrder" prefWidth="250.0" styleClass="addNewUserButton" text="Delete Order" />
+                     </children>
+                     <padding>
+                        <Insets bottom="25.0" />
+                     </padding>
+                  </VBox>
+               </children>
+               <padding>
+                  <Insets bottom="50.0" />
+               </padding>
+               <VBox.margin>
+                  <Insets top="50.0" />
+               </VBox.margin>
+            </VBox>
+            <Button fx:id="manageMenuBtn" mnemonicParsing="false" onAction="#manageMenuItems" prefWidth="250.0" styleClass="addNewUserButton" text="Manage Menu" />
+            <Button mnemonicParsing="false" onAction="#switchToLogin" styleClass="customerButton" text="Log Out">
+               <VBox.margin>
+                  <Insets top="30.0" />
+               </VBox.margin>
+            </Button>
+            </children>
+            <padding>
+                <Insets bottom="50.0" />
+            </padding>
+        </VBox>
+    </content>
+</ScrollPane>

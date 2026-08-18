@@ -1,0 +1,465 @@
+/* ----- Standard Buttons ----- */
+.welcomeViewButton {
+	-fx-background-color :  #F4A261;
+	-fx-border : 0px;
+	-fx-background-radius: 10px;
+	-fx-font-family: "Candara";
+	-fx-font-size: 36px;
+	-fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 5);
+}
+
+.button {
+    -fx-background-insets: 0;
+}
+
+.button:hover {
+	-fx-background-color :  #E6954C;
+	-fx-cursor: hand;
+}
+
+.button:pressed {
+	-fx-background-color : #D9823B;
+}
+
+
+/* ----- Standard Text ----- */
+.standardText {
+    -fx-font-family: "Candara";
+    -fx-font-size: 21px;
+}
+
+.smallHeading {
+    -fx-font-family: "Candara";
+    -fx-font-weight: bold;
+    -fx-font-size: 30px;
+}
+
+.mediumHeading {
+    -fx-font-family: "Candara";
+    -fx-font-weight: bold;
+    -fx-font-size: 40px;
+}
+
+.hyperlink {
+    -fx-font-family: "Candara";
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-font-size: 21px;
+}
+.hyperlink:hover {
+    -fx-font-size: 21px;
+}
+
+
+
+/* ----- Welcome Page Elements ----- */
+.titleBanner {
+    -fx-background-color: F4A261;
+    -fx-max-width: infinity;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 10, 0, 0, 5);}
+
+#welcomePageVBox {
+    -fx-background-color: #9AC18B;
+    -fx-background-radius: 3px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 10, 0, 0, 5);}
+
+.slideshowLabel {
+    -fx-background-radius: 10px;
+    -fx-background-color: #81B96C;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 5);
+}
+
+.textFieldStyle {
+    -fx-fill: grey;
+    -fx-font-size: 18px;
+}
+
+.text-field {
+    -fx-text-fill: black;
+}
+
+
+/* ----- Standard Container Elements ----- */
+.vBox {
+    -fx-background-color: white;
+}
+
+.hBox {
+	-fx-background-color : #F6E3BA ;
+}
+
+
+/* ----- Scrollbar Styling ----- */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-padding: 2px;
+}
+
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+    -fx-padding: 2px;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #90A4AE;
+    -fx-background-insets: 2, 2, 2;
+    -fx-background-radius: 5em;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #CFD8DC;
+    -fx-background-radius: 5em;
+}
+
+
+/* ----- Customer View Buttons ----- */
+.customerButton {
+    -fx-background-color: #F5AB70;
+    -fx-background-radius: 0px;
+    -fx-font-family: "Candara";
+    -fx-underline: false;
+    -fx-font-size: 30px;
+    -fx-height: 55;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 5);
+}
+
+.customerButton-active {
+    -fx-underline: true;
+    -fx-background-color: #D9823B;
+    -fx-font-size: 30px;
+    -fx-font-family: "Candara";
+    -fx-height: 55;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 5);
+}
+
+
+/* ----- Menu Styles ----- */
+#menuOuterVBox {
+    -fx-background-radius: 10;
+    -fx-background-color: #7d9d70;
+}
+
+.menuHeader {
+    -fx-background-color: white;
+}
+
+.menuHeaderButton {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-font-family: "Candara";
+    -fx-font-size: 20px;
+}
+
+.menuHeaderButton:hover {
+    -fx-background-color: rgba(244, 162, 97, 0.5);
+}
+
+.filterButton {
+    -fx-background-radius: 0;
+    -fx-background-color: #F5AB70;
+    -fx-font-family: "Candara";
+    -fx-font-size: 20px;
+    -fx-border-width: 2 0 2 0;
+    -fx-border-color: #D3D3D3;
+    -fx-pref-height: 40;
+}
+
+.menuItemBoxTop {
+    -fx-max-width: 575;
+    -fx-min-width: 575;
+    -fx-padding: 0 50 0 0;
+    -fx-min-height: 40px;
+    -fx-max-height: 40px;
+    -fx-background-color: #F5F5F5;
+    -fx-border-color: #D3D3D3; /* Faint dark grey border */
+    -fx-border-width: 1 0 0 0; /* Border width of 1px */
+    -fx-border-radius: 0;
+}
+
+.menuItemBoxBottom {
+    -fx-max-width: 575;
+    -fx-min-width: 575;
+    -fx-padding: 0 50 0 0;
+    -fx-min-height: 50px;
+    -fx-background-color: #F5F5F5;
+    -fx-border-color: #D3D3D3; /* Faint dark grey border */
+    -fx-border-width: 0 0 1 0; /* Border width of 1px */
+    -fx-border-radius: 0;
+}
+
+.menuItemBoxButton {
+    -fx-max-width: 75;
+    -fx-min-width: 75;
+    -fx-background-color: #F5F5F5;
+    -fx-border-color: #D3D3D3; /* Faint dark grey border */
+    -fx-border-width: 1 0 1 0; /* Border width of 1px */
+    -fx-alignment: center;
+}
+
+.menuItemTitle {
+    -fx-max-width: 450px;
+    -fx-font-family: "Candara";
+    -fx-font-size: 25px;
+    -fx-translate-x: 15;
+    -fx-translate-y: 5;
+}
+
+.menuItemPrice {
+    -fx-font-family: "Candara";
+    -fx-font-size: 15px;
+    -fx-translate-x: 25;
+    -fx-translate-y: 10;
+}
+
+.menuItemCal {
+    -fx-font-family: "Candara";
+    -fx-font-size: 15px;
+    -fx-translate-x: 35;
+    -fx-translate-y: 10;
+}
+
+.menuItemIngredients {
+    -fx-font-family: "Candara";
+    -fx-font-size: 15px;
+    -fx-translate-x: 15;
+    -fx-min-width: 573px;
+    -fx-max-width: 573px;
+}
+
+.menuItemBasketButton {
+    -fx-font-size: 13;
+    -fx-font-family: "Candara";
+    -fx-background-color: white;
+    -fx-background-radius: 3px;
+    -fx-pref-width: 20px;
+    -fx-pref-height: 20px;
+    -fx-translate-x: 0;
+    -fx-border-width: 1px;
+    -fx-border-color: #D3D3D3;
+}
+
+/* ----- Basket Styles ----- */
+.placeOrderButton {
+    -fx-background-color: F5AB70;
+    -fx-background-radius: 5px;
+    -fx-font-family: "Candara";
+    -fx-underline: false;
+    -fx-font-size: 20px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 5);
+}
+
+.basketSmallText {
+    -fx-font-family: "Candara";
+    -fx-font-size: 21px;
+    -fx-text-fill: white;
+    -fx-padding: 0 0 5 0;
+    -fx-min-height: 40;
+}
+
+.quantityText {
+    -fx-font-family: "Candara";
+    -fx-font-size: 21px;
+    -fx-text-fill: white;
+    -fx-max-width: 55;
+    -fx-min-height: 40;
+    -fx-padding: 0 13 0 13;
+}
+
+.basketButton {
+    -fx-background-radius: 1px;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-font-family: "Candara";
+    -fx-font-size: 20px;
+    -fx-text-fill: white;
+    -fx-min-width: 40px;
+    -fx-max-width: 40px;
+    -fx-min-height: 40px;
+    -fx-max-height: 40px;
+}
+
+
+/* ----- Alert Styles -----*/
+.custom-alert .dialog-pane {
+    -fx-background-color: white;
+    -fx-alignment: center;
+}
+
+.custom-alert .dialog-pane .content-Label {
+    -fx-font-size: 25px;
+    -fx-font-family: "Candara";
+    -fx-text-fill: black;
+    -fx-text-alignment: center;
+    -fx-alignment: center;
+}
+
+.custom-alert .dialog-pane .button-bar .container {
+    -fx-alignment: center;
+}
+
+.custom-alert .dialog-pane .button-bar .button {
+    -fx-alignment: center;
+    -fx-background-color: #F5F5F5;
+    -fx-text-fill: black;
+}
+
+.custom-alert .dialog-pane .button-bar .button:hover {
+    -fx-background-color: #E6954C;
+    -fx-text-fill: black;
+}
+
+
+/* ----- Manager Styles ----- */
+.deleteButton {
+    -fx-cursor: hand;
+}
+
+.updateButton {
+    -fx-background-color: #F5AB70;
+    -fx-background-radius: 0px;
+    -fx-font-family: "Candara";
+    -fx-font-size: 15px;
+    -fx-height: 55;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 5);
+}
+
+.addNewUserButton {
+    -fx-background-color: #F5AB70;
+    -fx-background-radius: 0px;
+    -fx-font-family: "Candara";
+    -fx-underline: false;
+    -fx-font-size: 20px;
+    -fx-height: 30;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 10, 0, 0, 5);
+}
+
+.combo-box {
+    -fx-background-insets: 0;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-font-family: "Candara";
+    -fx-font-size: 15px;
+    -fx-cursor: hand;
+}
+
+.combo-box .list-view .list-cell {
+    -fx-background-radius: 0px;
+    -fx-cursor: hand;
+    -fx-background-color: lightgray;
+    -fx-text-fill: black;
+    -fx-font-family: "Candara";
+    -fx-font-size: 12px;
+}
+
+.combo-box-base .arrow-button {
+    -fx-cursor: hand;
+    -fx-border-width: 5px 0;
+}
+
+
+/* ----- Sign Up Styles ----- */
+.staffIDLabel {
+    -fx-font-family: "Candara";
+    -fx-font-size: 30px;
+}
+
+.newUserNameField {
+    -fx-font-size: 20px;
+}
+
+.choice-box {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-font-family: "Candara";
+    -fx-font-size: 15px;
+    -fx-cursor: hand;
+}
+
+.choice-box .menu-item {
+    -fx-min-width: 300px;
+    -fx-max-width: 300px;
+    -fx-background-color: lightgray;
+    -fx-text-fill: black;
+    -fx-font-family: "Candara";
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+}
+
+/* ----- Payment Styles ----- */
+.cardEntryFields {
+    -fx-font-family: "Candara";
+    -fx-font-size: 15px;
+}
+
+/* ----- Waiter Styles ----- */
+.orderVBox {
+    -fx-cursor: hand;
+}
+
+.orderBoxTop {
+    -fx-max-width: 650;
+    -fx-min-width: 650;
+    -fx-padding: 0 50 0 0;
+    -fx-min-height: 40px;
+    -fx-max-height: 40px;
+    -fx-background-color: #F5F5F5;
+    -fx-border-color: #D3D3D3; /* Faint dark grey border */
+    -fx-border-width: 1 0 0 0; /* Border width of 1px */
+    -fx-border-radius: 0;
+}
+
+.orderBoxBottom {
+    -fx-max-width: 650;
+    -fx-min-width: 650;
+    -fx-padding: 0 50 0 0;
+    -fx-min-height: 55px;
+    -fx-background-color: #F5F5F5;
+    -fx-border-color: #D3D3D3; /* Faint dark grey border */
+    -fx-border-width: 0 0 1 0; /* Border width of 1px */
+    -fx-border-radius: 0;
+}
+
+.orderID {
+    -fx-min-width: 150px;
+    -fx-font-family: "Candara";
+    -fx-font-size: 25px;
+    -fx-translate-x: 15;
+    -fx-translate-y: 5;
+}
+
+.orderBasic {
+    -fx-min-width: 200px;
+    -fx-font-family: "Candara";
+    -fx-font-size: 25px;
+    -fx-translate-x: 15;
+    -fx-translate-y: 5;
+}
+
+.orderLong {
+    -fx-min-width: 620px;
+    -fx-max-width: 620px;
+    -fx-font-family: "Candara";
+    -fx-font-size: 15px;
+    -fx-translate-x: 15;
+    -fx-translate-y: 5;
+}
+
+.orderPayment {
+    -fx-min-width: 150px;
+    -fx-max-width: 150px;
+    -fx-font-family: "Candara";
+    -fx-font-size: 15px;
+    -fx-translate-x: 15;
+    -fx-translate-y: 10;
+}
+
+
+

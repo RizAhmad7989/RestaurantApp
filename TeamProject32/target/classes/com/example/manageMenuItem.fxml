@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<ScrollPane fitToHeight="true" fitToWidth="true" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.manageMenuItemsView">
+   <content>
+      <VBox prefWidth="1024.0">
+          <children>
+            <Label alignment="TOP_LEFT" maxHeight="-Infinity" minHeight="-Infinity" prefHeight="100.0" styleClass="titleBanner" stylesheets="@app.css" text="OAXACA" textAlignment="CENTER" textFill="WHITE">
+               <font>
+                  <Font name="Algerian" size="88.0" />
+               </font>
+            </Label>
+            <StackPane>
+               <children>
+                  <VBox id="welcomePageVBox" alignment="TOP_CENTER" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="250.0" prefWidth="800.0" stylesheets="@app.css" StackPane.alignment="CENTER">
+                     <StackPane.margin>
+                        <Insets top="50.0" />
+                     </StackPane.margin>
+                     <children>
+                        <Label alignment="TOP_CENTER" contentDisplay="TOP" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="100.0" styleClass="welcomeLabel" stylesheets="@app.css" text="Manage Menu Items" textAlignment="CENTER" textFill="WHITE">
+                           <font>
+                              <Font name="Candara Bold" size="84.0" />
+                           </font>
+                           <VBox.margin>
+                              <Insets />
+                           </VBox.margin>
+                        </Label>
+                        <VBox id="menuOuterVBox" maxWidth="-Infinity" prefHeight="150.0" prefWidth="700.0" stylesheets="@app.css">
+                           <VBox.margin>
+                              <Insets top="15.0" />
+                           </VBox.margin>
+                           <children>
+                              <Label styleClass="mediumHeading" text="Add Items" textFill="#fcfcfc">
+                                 <VBox.margin>
+                                    <Insets top="15.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <HBox prefHeight="100.0" prefWidth="200.0">
+                                 <children>
+                                    <Label prefWidth="250.0" styleClass="smallHeading" text="Item Name" textFill="WHITE">
+                                       <HBox.margin>
+                                          <Insets right="20.0" />
+                                       </HBox.margin>
+                                    </Label>
+                                    <Label prefWidth="150.0" styleClass="smallHeading" text="Price" textFill="WHITE">
+                                       <HBox.margin>
+                                          <Insets right="20.0" />
+                                       </HBox.margin>
+                                    </Label>
+                                    <Label styleClass="smallHeading" text="Calories" textFill="WHITE" />
+                                 </children>
+                                 <VBox.margin>
+                                    <Insets top="15.0" />
+                                 </VBox.margin>
+                              </HBox>
+                              <HBox prefHeight="100.0" prefWidth="200.0">
+                                 <VBox.margin>
+                                    <Insets top="5.0" />
+                                 </VBox.margin>
+                                 <children>
+                                        <TextField fx:id="itemNameField" maxHeight="-Infinity" minHeight="-Infinity" prefHeight="30.0" prefWidth="250.0" promptText="Item Name" styleClass="cardEntryFields">
+                                       <HBox.margin>
+                                          <Insets right="20.0" />
+                                       </HBox.margin>
+                                    </TextField>
+                                        <TextField fx:id="priceField" prefHeight="30.0" prefWidth="150.0" promptText="Price" styleClass="cardEntryFields">
+                                       <HBox.margin>
+                                          <Insets right="20.0" />
+                                       </HBox.margin>
+                                    </TextField>
+                                        <TextField fx:id="caloriesField" prefHeight="30.0" prefWidth="150.0" promptText="Calories" styleClass="cardEntryFields" />
+                                 </children>
+                              </HBox>
+                              <HBox prefHeight="100.0" prefWidth="200.0">
+                                 <VBox.margin>
+                                    <Insets />
+                                 </VBox.margin>
+                              </HBox>
+                              <Label styleClass="smallHeading" text="Allergens" textFill="WHITE">
+                                 <VBox.margin>
+                                    <Insets top="15.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <HBox prefHeight="100.0" prefWidth="200.0">
+                                 <VBox.margin>
+                                    <Insets top="3.0" />
+                                 </VBox.margin>
+                                 <children>
+                                        <TextField fx:id="allergensField" minHeight="-Infinity" prefHeight="30.0" prefWidth="590.0" promptText="Allergens" styleClass="cardEntryFields" />
+                                 </children>
+                              </HBox>
+                              <HBox prefHeight="100.0" prefWidth="200.0" />
+                              <Label styleClass="smallHeading" text="Ingredients" textFill="WHITE">
+                                 <VBox.margin>
+                                    <Insets top="15.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <HBox prefHeight="100.0" prefWidth="200.0">
+                                 <children>
+                                        <TextField fx:id="ingredientsField" minHeight="-Infinity" prefHeight="30.0" prefWidth="590.0" promptText="Ingredients" styleClass="cardEntryFields" />
+                                 </children>
+                                 <VBox.margin>
+                                    <Insets top="3.0" />
+                                 </VBox.margin>
+                              </HBox>
+                              <Label styleClass="smallHeading" text="Item Type" textFill="WHITE">
+                                 <VBox.margin>
+                                    <Insets top="15.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <HBox prefHeight="100.0" prefWidth="200.0">
+                                 <children>
+                                        <ComboBox fx:id="typeComboBox" prefWidth="150.0" promptText="Type">
+                                       <HBox.margin>
+                                          <Insets />
+                                       </HBox.margin>
+                                    </ComboBox>
+                                 </children>
+                                 <VBox.margin>
+                                    <Insets top="3.0" />
+                                 </VBox.margin>
+                              </HBox>
+                                  <Button fx:id="addItem" mnemonicParsing="false" onAction="#onAddItem" prefWidth="100.0" styleClass="addNewUserButton" text="Add">
+                                 <VBox.margin>
+                                    <Insets left="275.0" top="15.0" />
+                                 </VBox.margin>
+                              </Button>
+                           </children>
+                           <padding>
+                              <Insets bottom="25.0" left="25.0" />
+                           </padding>
+                        </VBox>
+                        <VBox id="menuOuterVBox" maxWidth="-Infinity" prefHeight="150.0" prefWidth="700.0" stylesheets="@app.css">
+                           <children>
+                              <Label styleClass="mediumHeading" text="Remove Items" textFill="#fcfcfc">
+                                 <VBox.margin>
+                                    <Insets top="15.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <HBox prefHeight="100.0" prefWidth="200.0">
+                                 <children>
+                                    <Label prefWidth="250.0" styleClass="smallHeading" text="Item Name" textFill="WHITE">
+                                       <HBox.margin>
+                                          <Insets right="20.0" />
+                                       </HBox.margin>
+                                    </Label>
+                                 </children>
+                                 <VBox.margin>
+                                    <Insets top="15.0" />
+                                 </VBox.margin>
+                              </HBox>
+                              <HBox prefHeight="100.0" prefWidth="200.0">
+                                 <VBox.margin>
+                                    <Insets top="5.0" />
+                                 </VBox.margin>
+                                 <children>
+                                        <TextField fx:id="itemNameField1" minHeight="-Infinity" prefHeight="30.0" promptText="Item Name" />
+                                 </children>
+                              </HBox>
+                              <Button fx:id="removeItem1" mnemonicParsing="false" onAction="#onRemoveItem" prefWidth="100.0" styleClass="addNewUserButton" text="Remove">
+                                 <VBox.margin>
+                                    <Insets left="275.0" />
+                                 </VBox.margin>
+                              </Button>
+                           </children>
+                           <padding>
+                              <Insets bottom="25.0" left="25.0" />
+                           </padding>
+                           <VBox.margin>
+                              <Insets top="25.0" />
+                           </VBox.margin>
+                        </VBox>
+                        <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="50.0">
+                           <children>
+                                  <Button fx:id="backButton" mnemonicParsing="false" onAction="#switchToCustomerView" prefWidth="200.0" styleClass="customerButton" text="Back" />
+                           </children>
+                           <VBox.margin>
+                              <Insets top="25.0" />
+                           </VBox.margin>
+                        </HBox>
+                     </children>
+                     <padding>
+                        <Insets bottom="25.0" />
+                     </padding>
+                  </VBox>
+               </children>
+               <VBox.margin>
+                  <Insets />
+               </VBox.margin>
+            </StackPane>
+          </children>
+         <padding>
+            <Insets bottom="100.0" />
+         </padding>
+      </VBox>
+   </content>
+</ScrollPane>

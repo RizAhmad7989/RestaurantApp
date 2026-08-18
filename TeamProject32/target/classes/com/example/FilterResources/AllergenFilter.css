@@ -1,0 +1,96 @@
+.root{
+    -fx-background-color: #fde2bf;
+    -fx-background-size: 300 620;
+}
+.filterButton { /*Applies to all buttons */
+    -fx-effect: dropshadow(three-pass-box,white,10,0,0,0);
+    -fx-shape: "M 25, 50 a 25,25 0 1,1 50,0 a 25,25 0 1,1 -50,0";
+    background-size:cover;
+    -fx-border-style: solid;
+    -fx-border-width: 3px;
+    -fx-border-color: white;
+    -fx-pref-height: 70px;
+    -fx-pref-width: 70px;
+    -fx-min-height: 70px;
+    -fx-min-width: 70px;
+    vertical-align: top;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+}
+
+.filterButton:hover{
+    -fx-border-color: #ffa03c;
+    -fx-border-style: solid;
+    -fx-border-width: 4px;
+    -fx-effect: dropshadow(three-pass-box, #ffc83c,12,0,0,0);
+}
+.Labels{
+    -fx-font-family: "sans-serif";
+    -fx-font-size: 10pt;
+    -fx-font-weight: bold;
+    text-align: center;
+}
+.toggle-button:focused,
+.toggle-button{
+    -fx-effect: dropshadow(three-pass-box,white,10,0,0,0);
+    -fx-border-style: solid;
+    -fx-border-width: 3px;
+    -fx-border-color: white;
+}
+.toggle-button:selected,
+.toggle-button:selected:focused{
+    -fx-border-color: #ffa03c;
+    -fx-border-style: solid;
+    -fx-border-width: 4px;
+    -fx-effect: dropshadow(three-pass-box, #ffc83c,12,0,0,0);
+}
+#Btn1{ /*Crustaceans - Toggle Button*/
+    -fx-background-image: url("FilterResources/crustaceans.png");
+}
+#Btn2{ /*peanuts*/
+    -fx-background-image: url("FilterResources/peanuts.png");
+}
+#Btn3{ /*Eggs*/
+    -fx-background-image: url("FilterResources/eggs.png");
+}
+#Btn4{ /*Fish*/
+    -fx-background-image: url("FilterResources/fish.png");
+}
+#Btn5{ /*Nuts*/
+    -fx-background-image: url("FilterResources/nuts.png");
+}
+#Btn6{ /*Gluten*/
+    -fx-background-image: url("FilterResources/gluten.png");
+}
+#Btn7{ /*Sulphites*/
+    -fx-background-image: url("FilterResources/sulphites.png");
+}
+#Btn8{ /*Celery*/
+    -fx-background-image: url("FilterResources/celery.png");
+}
+#Btn9{ /*Soybeans*/
+    -fx-background-image: url("FilterResources/soybeans.png");
+}
+#Btn10{ /*Dairy*/
+    -fx-background-image: url("FilterResources/dairy.png");
+}
+#Btn11{ /*Molluscs*/
+    -fx-background-image: url("FilterResources/molluscs.png");
+}
+#Btn12{ /*Mustard*/
+    -fx-background-image: url("FilterResources/mustard.png");
+}
+#Btn13{ /*Sesame*/
+    -fx-background-image: url("FilterResources/sesame.png");
+}
+#Btn14{ /*Lupin*/
+    -fx-background-image: url("FilterResources/lupin.png");
+}
+#backBtn{
+    -fx-effect: dropshadow(three-pass-box,black,8,0,0,0);
+    -fx-shape: "M 25, 50 a 25,25 0 1,1 50,0 a 25,25 0 1,1 -50,0";
+    -fx-border-style: solid;
+    -fx-border-width: 3px;
+    -fx-border-color: black;
+    -fx-background-image: url("FilterResources/backBtn.png");
+}

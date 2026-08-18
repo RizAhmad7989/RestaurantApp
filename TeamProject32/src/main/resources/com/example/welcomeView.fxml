@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fitToHeight="true" fitToWidth="true" stylesheets="@app.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.WelcomeView">
+   <content>
+      <VBox alignment="TOP_CENTER" prefHeight="850.0" prefWidth="1024.0" styleClass="vBox" stylesheets="@app.css">
+         <children>
+            <Label alignment="TOP_LEFT" maxHeight="-Infinity" minHeight="-Infinity" prefHeight="100.0" styleClass="titleBanner" stylesheets="@app.css" text="OAXACA" textAlignment="CENTER" textFill="WHITE" VBox.vgrow="NEVER">
+               <font>
+                  <Font name="Algerian" size="88.0" />
+               </font>
+            </Label>
+            <StackPane prefHeight="150.0" prefWidth="200.0">
+               <children>
+                  <VBox id="welcomePageVBox" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="330.0" prefWidth="800.0" stylesheets="@app.css" StackPane.alignment="TOP_CENTER">
+                     <children>
+                        <HBox prefHeight="100.0" prefWidth="200.0">
+                           <children>
+                              <VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="330.0" prefWidth="300.0" stylesheets="@app.css">
+                                 <children>
+                                    <Label alignment="CENTER" styleClass="welcomeLabel" stylesheets="@app.css" text="Hola!" textAlignment="CENTER" textFill="WHITE">
+                                       <font>
+                                          <Font name="Candara Bold" size="84.0" />
+                                       </font>
+                                       <padding>
+                                          <Insets left="30.0" />
+                                       </padding>
+                                       <VBox.margin>
+                                          <Insets top="15.0" />
+                                       </VBox.margin>
+                                    </Label>
+                                    <Button id="viewMenuButton" fx:id="viewMenu" alignment="CENTER" contentDisplay="CENTER" graphicTextGap="0.0" mnemonicParsing="false" onAction="#verifyTableNum" prefHeight="68.0" prefWidth="241.0" styleClass="welcomeViewButton" stylesheets="@app.css" text="View Menu">
+                                       <font>
+                                          <Font name="Arial" size="36.0" />
+                                       </font>
+                                       <VBox.margin>
+                                          <Insets bottom="15.0" left="30.0" top="15.0" />
+                                       </VBox.margin>
+                                    </Button>
+                                    <Button id="staffLoginButton" fx:id="staffLogin" alignment="CENTER" depthTest="DISABLE" mnemonicParsing="false" onAction="#switchToLogin" prefHeight="68.0" prefWidth="241.0" styleClass="welcomeViewButton" stylesheets="@app.css" text="Staff Login" textAlignment="CENTER" wrapText="true">
+                                       <font>
+                                          <Font name="Arial Bold" size="36.0" />
+                                       </font>
+                                       <VBox.margin>
+                                          <Insets left="30.0" />
+                                       </VBox.margin>
+                                    </Button>
+                                 </children>
+                              </VBox>
+                              <Label alignment="CENTER" maxWidth="-Infinity" prefHeight="280.0" prefWidth="430.0" styleClass="slideshowLabel" stylesheets="@app.css" text="(placeholder for slideshow of food)">
+                                 <HBox.margin>
+                                    <Insets left="35.0" top="25.0" />
+                                 </HBox.margin>
+                                 <font>
+                                    <Font name="System Italic" size="22.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </HBox>
+                     </children>
+                  </VBox>
+               </children>
+               <VBox.margin>
+                  <Insets top="50.0" />
+               </VBox.margin>
+            </StackPane>
+            <VBox id="welcomePageVBox" fx:id="tableNumberVBox" alignment="CENTER" maxHeight="100.0" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="75.0" prefWidth="800.0" styleClass="welcomePageVBox">
+               <children>
+                  <HBox alignment="CENTER" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="75.0" prefWidth="800.0" spacing="10.0">
+                     <VBox.margin>
+                        <Insets top="25.0" />
+                     </VBox.margin>
+                     <children>
+                        <Label styleClass="smallHeading" text="Enter Your Table Number: " textFill="WHITE" />
+                        <TextField fx:id="tableTextField" prefHeight="33.0" prefWidth="120.0" promptText="67" styleClass="textFieldStyle" stylesheets="@app.css" />
+                     </children>
+                  </HBox>
+                  <Label fx:id="errorLabel" styleClass="standardText" textFill="#c60505">
+                     <VBox.margin>
+                        <Insets bottom="5.0" />
+                     </VBox.margin>
+                  </Label>
+               </children>
+               <VBox.margin>
+                  <Insets top="25.0" />
+               </VBox.margin>
+            </VBox>
+            <VBox id="welcomePageVBox" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" minHeight="-Infinity" prefHeight="125.0" prefWidth="800.0" stylesheets="@app.css">
+               <children>
+                  <StackPane prefHeight="150.0" prefWidth="200.0">
+                     <children>
+                        <Label alignment="CENTER" contentDisplay="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="80.0" prefWidth="600.0" styleClass="slideshowLabel" stylesheets="@app.css" text="(placeholder for slidshow of reviews)">
+                           <font>
+                              <Font name="System Italic" size="22.0" />
+                           </font>
+                        </Label>
+                     </children>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </StackPane>
+               </children>
+               <VBox.margin>
+                  <Insets top="50.0" />
+               </VBox.margin>
+            </VBox>
+         </children>
+         <effect>
+            <DropShadow />
+         </effect>
+      </VBox>
+   </content>
+</ScrollPane>
